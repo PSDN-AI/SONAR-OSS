@@ -228,6 +228,12 @@ class TestApiAdaptersReceiveTheLanguage:
         model = registry.create_model("whisper_api", language="ko", api_key="test-key")
         assert model.language == "ko"
 
+    def test_yoob_asr_pro_v1_api_language_forwarded(self):
+        model = registry.create_model("yoob_asr_pro_v1_api", language="en", api_key="test-key")
+        assert model.language == "en"
+        assert model.provider == "yoob"
+        assert model.provider_model_id == "yoob-asr-pro-v1"
+
 
 # ---------------------------------------------------------------------------
 # scores.json protocol follows the model that ran (ties into #184's contract)

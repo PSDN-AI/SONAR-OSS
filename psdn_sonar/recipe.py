@@ -64,6 +64,7 @@ _API_PROVIDERS = {
     "elevenlabs_api": "elevenlabs",
     "whisper_api": "openai",
     "assemblyai_api": "assemblyai",
+    "yoob_asr_pro_v1_api": "yoob",
 }
 
 

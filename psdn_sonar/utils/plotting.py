@@ -39,6 +39,7 @@ class ASRResultPlotter:
         "wav2vec2_bengali": "Wav2Vec2-Bengali",
         "whisper_api": "Whisper API",
         "assemblyai_api": "AssemblyAI API",
+        "yoob_asr_pro_v1_api": "Yoob-ASR-Pro v1 API",
         "banglaasr_v5": "BanglaASR v5",
         "tugstugi_bengali": "Tugstugi Bengali",
         "tugstugi_bengali_regional": "Tugstugi Regional",
