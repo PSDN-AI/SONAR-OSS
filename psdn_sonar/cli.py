@@ -61,6 +61,7 @@ _API_MODEL_ENV_VARS = {
     "whisper_api": ("OPENAI_API_KEY",),
     "elevenlabs_api": ("ELEVENLABS_API_KEY", "XI_API_KEY"),
     "assemblyai_api": ("ASSEMBLYAI_API_KEY",),
+    "yoob_asr_pro_v1_api": ("YOOB_API_KEY",),
 }
 
 

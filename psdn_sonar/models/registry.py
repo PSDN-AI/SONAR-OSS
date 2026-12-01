@@ -113,6 +113,9 @@ _MODEL_CONFIGS: Dict[str, Tuple[str, dict]] = {
     "elevenlabs_api": ("psdn_sonar.models.apis.ElevenLabsAPIModel", {}),
     "whisper_api": ("psdn_sonar.models.apis.WhisperAPIModel", {}),
     "assemblyai_api": ("psdn_sonar.models.apis.AssemblyAIAPIModel", {}),
+    # Opt-in multilingual hosted API (not in LANGUAGE_DEFAULT_MODELS to keep
+    # existing default rosters unchanged; select via --models yoob_asr_pro_v1_api).
+    "yoob_asr_pro_v1_api": ("psdn_sonar.models.apis.YoobAPIModel", {"model": "yoob-asr-pro-v1"}),
     # Special-case models
     "banglaasr_v5": ("psdn_sonar.models.huggingface.BanglaASRV5Model", {}),
 }

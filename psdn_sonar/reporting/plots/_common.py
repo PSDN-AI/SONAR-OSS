@@ -11,6 +11,7 @@ _API_MODEL_NAMES = {
     "whisper_api": "Whisper API",
     "elevenlabs_api": "ElevenLabs API",
     "assemblyai_api": "AssemblyAI API",
+    "yoob_asr_pro_v1_api": "Yoob-ASR-Pro v1 API",
 }
 
 _NUMERIC_COLUMNS = ("snr_db", "wer", "cer", "clipping_ratio", "silence_ratio", "inference_latency_s")

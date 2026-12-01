@@ -26,6 +26,7 @@ class TestListModels:
         assert "whisper_api" in models
         assert "elevenlabs_api" in models
         assert "assemblyai_api" in models
+        assert "yoob_asr_pro_v1_api" in models
         assert "banglaasr_v5" in models
 
     def test_matches_config_keys(self):
